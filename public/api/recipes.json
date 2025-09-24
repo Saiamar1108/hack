@@ -1,0 +1,51 @@
+[
+  {
+    "id": "chicken-broccoli-stir-fry",
+    "title": "Chicken Broccoli Stir Fry",
+    "description": "Healthy stir fry with tender chicken, broccoli, and garlic sauce.",
+    "image": "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop",
+    "ingredients": ["chicken", "broccoli", "garlic", "soy sauce", "rice"],
+    "cookingTime": 25,
+    "calories": 320,
+    "protein": 28,
+    "diets": ["gluten-free"],
+    "tags": ["healthy", "quick"]
+  },
+  {
+    "id": "garlic-butter-salmon",
+    "title": "Garlic Butter Salmon",
+    "description": "Pan-seared salmon in garlic butter sauce.",
+    "image": "https://images.pixabay.com/photo/2016/06/08/00/03/salmon-1443727_1280.jpg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop",
+    "ingredients": ["salmon", "garlic", "butter", "lemon"],
+    "cookingTime": 15,
+    "calories": 280,
+    "protein": 35,
+    "diets": ["keto", "gluten-free"],
+    "tags": ["low carb"]
+  },
+  {
+    "id": "vegetable-curry",
+    "title": "Spiced Vegetable Curry",
+    "description": "Rich and flavorful curry with mixed vegetables and coconut milk.",
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop",
+    "ingredients": ["potato", "carrot", "coconut milk", "curry"],
+    "cookingTime": 40,
+    "calories": 240,
+    "protein": 8,
+    "diets": ["vegan", "vegetarian"],
+    "tags": ["vegan", "spicy"]
+  },
+  {
+    "id": "pasta-primavera",
+    "title": "Fresh Pasta Primavera",
+    "description": "Light pasta with seasonal vegetables and parmesan.",
+    "image": "https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=400&h=300&fit=crop",
+    "ingredients": ["pasta", "tomato", "zucchini", "parmesan"],
+    "cookingTime": 20,
+    "calories": 380,
+    "protein": 15,
+    "diets": ["vegetarian"],
+    "tags": ["fresh"]
+  }
+]
+
